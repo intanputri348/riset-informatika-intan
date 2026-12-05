@@ -1,1 +1,0 @@
-# riset-informatika-intan
